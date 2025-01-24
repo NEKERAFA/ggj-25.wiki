@@ -1,4 +1,4 @@
 
 [# Sistemas](https://github.com/NEKERAFA/ggj-25/wiki/Sistemas)
-# Mecánicas
+[# Mecánicas](https://github.com/NEKERAFA/ggj-25/wiki/Mec%C3%A1nicas)
 # Desarrollo de la historia
