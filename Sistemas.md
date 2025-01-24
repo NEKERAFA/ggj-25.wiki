@@ -23,8 +23,10 @@ Te chocaste con la realidad. Te echan a ti del piso
 ## FASES DE JUEGO
 ### Dialogo
 Aparece el trozo de diálogo en pantalla
+
 ### Elección
 Eliges los fragmentos para avanzar
+
 ### Movimiento
 Te mueves hacia la "meta"
 
