@@ -15,7 +15,7 @@ Cuadrícula: zona de colocación de las palabras
 
 Zona de movimiento pixelado: ahí no van las palabras por lo que se mueve pixel a pixel
 
-## PALABRAS POR RONDA
+### Cantidad
 1ªNivel->1 palabra por globo
 
 2ªNivel->2 palabras por globo en el caso de Lila y 1 en caso de Paula
