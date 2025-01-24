@@ -1,9 +1,9 @@
 ## PACIENCIA
 ### Lila
-* Paciencia: 4 puntos
+* Paciencia: 5 puntos
 
 ### Paula
-* Paciencia: 2 puntos
+* Paciencia: 7 puntos
 
 
 ## NIVEL DE MOLESTIA
@@ -28,6 +28,10 @@ Aparece el trozo de diálogo en pantalla
 Eliges los fragmentos para avanzar
 
 ### Movimiento
-Te mueves hacia la "meta"
+Te mueves hacia el punto seguro o la "meta" si es la parte final 
+
+## NIVELES
+Va a haber 3 niveles que dividiremos en 3 rondas por nivel. Esto implica 9 burbujas de diálogo máximas por personaje.
+
 
 
