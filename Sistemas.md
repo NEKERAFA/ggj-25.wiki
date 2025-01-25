@@ -1,19 +1,3 @@
-## PACIENCIA
-### Lila
-* Paciencia: 5 puntos
-
-### Paula
-* Paciencia: 7 puntos
-
-
-## NIVEL DE MOLESTIA
-### Lila
-* Molestia: 2 palabras
-
-### Paula
-* Molestia: 1 palabra
-
-
 ## MUERTE
 ### Caída
 Saliste de la burbuja. Te echan a ti del piso
